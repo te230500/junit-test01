@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="com.example.AppTest" time="0.022" tests="1" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="com.example.AppTest" time="0.015" tests="1" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="MS932"/>
-    <property name="java.class.path" value="D:\r08_dev\workspace\junit-test01\target\test-classes;D:\r08_dev\workspace\junit-test01\target\classes;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\junit\jupiter\junit-jupiter\5.9.1\junit-jupiter-5.9.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\junit\jupiter\junit-jupiter-api\5.9.1\junit-jupiter-api-5.9.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\junit\platform\junit-platform-commons\1.9.1\junit-platform-commons-1.9.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\junit\jupiter\junit-jupiter-params\5.9.1\junit-jupiter-params-5.9.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\junit\jupiter\junit-jupiter-engine\5.9.1\junit-jupiter-engine-5.9.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\junit\platform\junit-platform-engine\1.9.1\junit-platform-engine-1.9.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\assertj\assertj-core\3.23.1\assertj-core-3.23.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\net\bytebuddy\byte-buddy\1.12.10\byte-buddy-1.12.10.jar;"/>
+    <property name="java.class.path" value="D:\r08_dev\workspace\junit-test01\target\test-classes;D:\r08_dev\workspace\junit-test01\target\classes;C:\Users\hokto\.m2\repository\org\junit\jupiter\junit-jupiter\5.9.1\junit-jupiter-5.9.1.jar;C:\Users\hokto\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.1\junit-jupiter-api-5.9.1.jar;C:\Users\hokto\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\hokto\.m2\repository\org\junit\platform\junit-platform-commons\1.9.1\junit-platform-commons-1.9.1.jar;C:\Users\hokto\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\hokto\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.9.1\junit-jupiter-params-5.9.1.jar;C:\Users\hokto\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.9.1\junit-jupiter-engine-5.9.1.jar;C:\Users\hokto\.m2\repository\org\junit\platform\junit-platform-engine\1.9.1\junit-platform-engine-1.9.1.jar;C:\Users\hokto\.m2\repository\org\assertj\assertj-core\3.23.1\assertj-core-3.23.1.jar;C:\Users\hokto\.m2\repository\net\bytebuddy\byte-buddy\1.12.10\byte-buddy-1.12.10.jar;"/>
     <property name="java.vm.vendor" value="Oracle Corporation"/>
     <property name="sun.arch.data.model" value="64"/>
     <property name="user.variant" value=""/>
@@ -15,9 +15,9 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="JP"/>
     <property name="sun.boot.library.path" value="D:\r08_dev\jdk-21.0.9\bin"/>
-    <property name="sun.java.command" value="C:\Users\hokto\AppData\Local\Temp\surefire16640696452802562674\surefirebooter2866965243586295155.jar C:\Users\hokto\AppData\Local\Temp\surefire16640696452802562674 2026-05-21T11-26-32_843-jvmRun1 surefire16594882207547319708tmp surefire_08287474864648143772tmp"/>
+    <property name="sun.java.command" value="C:\Users\hokto\AppData\Local\Temp\surefire6508384525877893098\surefirebooter5870475159781041187.jar C:\Users\hokto\AppData\Local\Temp\surefire6508384525877893098 2026-05-22T22-06-43_729-jvmRun1 surefire13532258272024530111tmp surefire_05879433422391555474tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="surefire.test.class.path" value="D:\r08_dev\workspace\junit-test01\target\test-classes;D:\r08_dev\workspace\junit-test01\target\classes;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\junit\jupiter\junit-jupiter\5.9.1\junit-jupiter-5.9.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\junit\jupiter\junit-jupiter-api\5.9.1\junit-jupiter-api-5.9.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\junit\platform\junit-platform-commons\1.9.1\junit-platform-commons-1.9.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\junit\jupiter\junit-jupiter-params\5.9.1\junit-jupiter-params-5.9.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\junit\jupiter\junit-jupiter-engine\5.9.1\junit-jupiter-engine-5.9.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\junit\platform\junit-platform-engine\1.9.1\junit-platform-engine-1.9.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\org\assertj\assertj-core\3.23.1\assertj-core-3.23.1.jar;D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository\net\bytebuddy\byte-buddy\1.12.10\byte-buddy-1.12.10.jar;"/>
+    <property name="surefire.test.class.path" value="D:\r08_dev\workspace\junit-test01\target\test-classes;D:\r08_dev\workspace\junit-test01\target\classes;C:\Users\hokto\.m2\repository\org\junit\jupiter\junit-jupiter\5.9.1\junit-jupiter-5.9.1.jar;C:\Users\hokto\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.9.1\junit-jupiter-api-5.9.1.jar;C:\Users\hokto\.m2\repository\org\opentest4j\opentest4j\1.2.0\opentest4j-1.2.0.jar;C:\Users\hokto\.m2\repository\org\junit\platform\junit-platform-commons\1.9.1\junit-platform-commons-1.9.1.jar;C:\Users\hokto\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\hokto\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.9.1\junit-jupiter-params-5.9.1.jar;C:\Users\hokto\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.9.1\junit-jupiter-engine-5.9.1.jar;C:\Users\hokto\.m2\repository\org\junit\platform\junit-platform-engine\1.9.1\junit-platform-engine-1.9.1.jar;C:\Users\hokto\.m2\repository\org\assertj\assertj-core\3.23.1\assertj-core-3.23.1.jar;C:\Users\hokto\.m2\repository\net\bytebuddy\byte-buddy\1.12.10\byte-buddy-1.12.10.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\hokto"/>
     <property name="user.language" value="ja"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\hokto\AppData\Local\Temp\surefire16640696452802562674\surefirebooter2866965243586295155.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\hokto\AppData\Local\Temp\surefire6508384525877893098\surefirebooter5870475159781041187.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.9+7-LTS-338"/>
@@ -41,7 +41,7 @@
     <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
     <property name="file.encoding" value="UTF-8"/>
     <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
-    <property name="localRepository" value="D:\r08_dev\apache-maven-3.9.14\conf\settings.xml\..\..\repository"/>
+    <property name="localRepository" value="C:\Users\hokto\.m2\repository"/>
     <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
     <property name="java.io.tmpdir" value="C:\Users\hokto\AppData\Local\Temp\"/>
     <property name="java.version" value="21.0.9"/>
@@ -58,5 +58,5 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="shouldAnswerWithTrue" classname="com.example.AppTest" time="0.015"/>
+  <testcase name="shouldAnswerWithTrue" classname="com.example.AppTest" time="0.013"/>
 </testsuite>
